@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Festival de Música</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+        }
+        header {
+            background: #e60023;
+            color: #fff;
+            padding: 1rem 2rem;
+            font-size: 2rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .subheader {
+            text-align: center;
+            padding: 1rem 2rem;
+            font-size: 1.2rem;
+            color: #e60023;
+            background: #fff;
+            margin-bottom: 1rem;
+        }
+        .gallery {
+            column-count: 4;
+            column-gap: 1rem;
+            padding: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .pin {
+            background: #fff;
+            margin-bottom: 1rem;
+            border-radius: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            overflow: hidden;
+            break-inside: avoid;
+            display: flex;
+            flex-direction: column;
+        }
+        .pin img {
+            width: 100%;
+            display: block;
+            border-bottom: 1px solid #eee;
+        }
+        .pin .desc {
+            padding: 1rem;
+            font-size: 1rem;
+            color: #333;
+        }
+        .pin .info {
+            padding: 0 1rem 1rem 1rem;
+            font-size: 0.95rem;
+            color: #666;
+        }
+        @media (max-width: 900px) {
+            .gallery { column-count: 2; }
+        }
+        @media (max-width: 600px) {
+            .gallery { column-count: 1; padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>Festival de Música IFPR</header>
+    <div class="subheader">
+        Venha curtir uma programação incrível com bandas e artistas locais! <br>
+        Data: "sabado do festival de musica" horário: 9h às 12:30h.
+    </div>
+    <div class="gallery">
+        <div class="pin">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=400&q=80" alt="Banda Acústica">
+            <div class="desc">Banda Acústica</div>
+            <div class="info">Sábado, 16h<br>Pop Rock nacional</div>
+        </div>
+        <div class="pin">
+            <img src="https://images.unsplash.com/photo-1465101178521-c1a2b3c7c8c5?auto=format&fit=crop&w=400&q=80" alt="Batucada Brasil">
+            <div class="desc">Batucada Brasil</div>
+            <div class="info">Sábado, 18h<br>Samba e Percussão</div>
+        </div>
+        <div class="pin">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="DJ Livia">
+            <div class="desc">DJ Livia</div>
+            <div class="info">Sexta, 22h<br>Eletrônica</div>
+        </div>
+        <div class="pin">
+            <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d9c09?auto=format&fit=crop&w=400&q=80" alt="Trio Sertanejo">
+            <div class="desc">Trio Sertanejo</div>
+            <div class="info">Domingo, 15h<br>Sertanejo universitário</div>
+        </div>
+        <div class="pin">
+            <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Vintage Soul">
+            <div class="desc">Vintage Soul</div>
+            <div class="info">Domingo, 19h<br>Soul e Funk</div>
+        </div>
+        <div class="pin">
+            <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Vozes do Rap">
+            <div class="desc">Vozes do Rap</div>
+            <div class="info">Sexta, 20h<br>Rap e Hip-Hop</div>
+        </div>
+        <div class="pin">
+            <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=400&q=80" alt="Orquestra Jovem">
+            <div class="desc">Orquestra Jovem</div>
+            <div class="info">Sábado, 14h<br>Música clássica</div>
+        </div>
+        <div class="pin">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Notas Tropicais">
+            <div class="desc">Notas Tropicais</div>
+            <div class="info">Domingo, 17h<br>MPB</div>
+        </div>
+        <!-- Adicione mais artistas/bandas se desejar -->
+    </div>
+</body>
+</html>

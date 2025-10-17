@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #1c1c1c; /* Dark background inspired by the album cover */
+    color: #e0e0e0; /* Light text color for contrast */
+}
+
+header {
+    background: #e60023; /* Deep red color */
+    color: #fff;
+    padding: 1rem 2rem;
+    font-size: 2rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.subheader {
+    text-align: center;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    color: #e60023; /* Deep red color */
+    background: #fff; /* White background for contrast */
+    margin-bottom: 1rem;
+}
+
+.gallery {
+    column-count: 4;
+    column-gap: 1rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.pin {
+    background: #2a2a2a; /* Darker card background */
+    margin-bottom: 1rem;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    break-inside: avoid;
+    display: flex;
+    flex-direction: column;
+}
+
+.pin img {
+    width: 100%;
+    display: block;
+    border-bottom: 1px solid #444; /* Darker border */
+}
+
+.pin .desc {
+    padding: 1rem;
+    font-size: 1rem;
+    color: #e0e0e0; /* Light text color */
+}
+
+.pin .info {
+    padding: 0 1rem 1rem 1rem;
+    font-size: 0.95rem;
+    color: #bbb; /* Lighter text for info */
+}
+
+button {
+    background-color: #e60023; /* Button color */
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c7001a; /* Darker shade on hover */
+}
+
+@media (max-width: 900px) {
+    .gallery {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        column-count: 1;
+        padding: 1rem;
+    }
+}
